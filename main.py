@@ -23,6 +23,7 @@ def main():
         screen.fill(BLACK)
         player_model.draw(screen)
         pygame.display.flip()
+        player_model.update(dt)
         game_clock.tick(60)
         dt =game_clock.tick(60)/1000
         
